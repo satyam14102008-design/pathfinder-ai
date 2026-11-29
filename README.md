@@ -2,7 +2,7 @@
 
 > **From career confusion to a clear, personalised path.**
 
-▶ **Watch the demo:** `[ADD GOOGLE DRIVE LINK]`
+▶ **Watch the demo:** [Watch Demo Video on Google Drive](https://drive.google.com/file/d/1hbpeUM8psYB4ZkvqUYrE3B_VAebZy6E-/view?usp=sharing)
 
 ---
 
